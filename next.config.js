@@ -6,11 +6,6 @@ const nextConfig = {
   // Enable React strict mode
   reactStrictMode: true,
 
-  // Disable ESLint during builds for performance
-  eslint: {
-    ignoreDuringBuilds: true,
-  },
-
   // Redirects for legacy pages
   async redirects() {
     return [
@@ -102,12 +97,12 @@ const nextConfig = {
 
   // Image optimization
   images: {
-    domains: [
-      "firebasestorage.googleapis.com",
-      "i.gr-assets.com",
-      "images.unsplash.com",
-      "source.unsplash.com",
-      "books.google.com",
+    remotePatterns: [
+      { protocol: "https", hostname: "firebasestorage.googleapis.com" },
+      { protocol: "https", hostname: "i.gr-assets.com" },
+      { protocol: "https", hostname: "images.unsplash.com" },
+      { protocol: "https", hostname: "source.unsplash.com" },
+      { protocol: "https", hostname: "books.google.com" },
     ],
     formats: ["image/webp"],
     deviceSizes: [640, 750, 828, 1080, 1200, 1920, 2048],
@@ -127,17 +122,6 @@ const nextConfig = {
 
   // Enable compression
   compress: true,
-
-  // Simplified webpack configuration
-  webpack: (config, { dev, isServer }) => {
-    // Production optimizations
-    if (!dev && !isServer) {
-      config.optimization.usedExports = true;
-      config.optimization.minimize = true;
-    }
-
-    return config;
-  },
 };
 
 module.exports = nextConfig;
