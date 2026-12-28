@@ -88,13 +88,13 @@ const BookDetail = ({ book, onClose }: BookDetailProps) => {
           </button>
         </div>
         <div className="p-4 flex flex-col md:flex-row gap-6">
-          <div className="flex-shrink-0">
+          <div className="shrink-0">
             <Image 
               src={coverUrl}
               alt={book.title}
               width={240}
               height={340}
-              className="rounded shadow-md"
+              className="rounded-sm shadow-md"
               onError={(e) => {
                 const target = e.target as HTMLImageElement;
                 target.onerror = null;
@@ -154,7 +154,7 @@ const BookDetail = ({ book, onClose }: BookDetailProps) => {
                       href={googleBook.previewLink} 
                       target="_blank" 
                       rel="noopener noreferrer"
-                      className="px-4 py-2 bg-blue-600 text-white rounded hover:bg-blue-700 inline-block"
+                      className="px-4 py-2 bg-blue-600 text-white rounded-sm hover:bg-blue-700 inline-block"
                     >
                       View on Google Books
                     </a>
@@ -214,7 +214,7 @@ const BookCard = ({ book, onViewDetails }: { book: Book, onViewDetails: (book: B
           width={120}
           height={180}
           style={{ objectFit: 'contain' }}
-          className="rounded shadow-sm max-w-full"
+          className="rounded-sm shadow-xs max-w-full"
           onError={() => setImgError(true)}
           priority={true}
         />

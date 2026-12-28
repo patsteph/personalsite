@@ -31,7 +31,7 @@ export default function HomePage({ recentPosts }: HomePageProps) {
           {t("welcome.title", "Welcome")}
         </h1>
 
-        <div className="bg-white rounded-lg shadow p-3 mb-8">
+        <div className="bg-white rounded-lg shadow-sm p-3 mb-8">
           <p className="text-xl text-steel-blue leading-relaxed mb-2">
             {t(
               "welcome.intro",
@@ -54,7 +54,7 @@ export default function HomePage({ recentPosts }: HomePageProps) {
         </h2>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4">
-          <div className="bg-white rounded-lg shadow p-3 hover:shadow-md transition-shadow">
+          <div className="bg-white rounded-lg shadow-sm p-3 hover:shadow-md transition-shadow">
             <BookOpenIcon className="h-6 w-6 text-steel-blue mb-2" />
             <h3 className="text-lg font-semibold text-steel-blue mb-1">
               {t("nav.books", "Books")}
@@ -82,7 +82,7 @@ export default function HomePage({ recentPosts }: HomePageProps) {
             </Link>
           </div>
 
-          <div className="bg-white rounded-lg shadow p-3 hover:shadow-md transition-shadow">
+          <div className="bg-white rounded-lg shadow-sm p-3 hover:shadow-md transition-shadow">
             <PencilSquareIcon className="h-6 w-6 text-steel-blue mb-2" />
             <h3 className="text-lg font-semibold text-steel-blue mb-1">
               {t("nav.blog", "Blog")}
@@ -112,7 +112,7 @@ export default function HomePage({ recentPosts }: HomePageProps) {
             </Link>
           </div>
 
-          <div className="bg-white rounded-lg shadow p-3 hover:shadow-md transition-shadow">
+          <div className="bg-white rounded-lg shadow-sm p-3 hover:shadow-md transition-shadow">
             <NewspaperIcon className="h-6 w-6 text-steel-blue mb-2" />
             <h3 className="text-lg font-semibold text-steel-blue mb-1">
               {t("nav.signals", "Signals")}
@@ -142,7 +142,7 @@ export default function HomePage({ recentPosts }: HomePageProps) {
             </Link>
           </div>
 
-          <div className="bg-white rounded-lg shadow p-3 hover:shadow-md transition-shadow">
+          <div className="bg-white rounded-lg shadow-sm p-3 hover:shadow-md transition-shadow">
             <BriefcaseIcon className="h-6 w-6 text-steel-blue mb-2" />
             <h3 className="text-lg font-semibold text-steel-blue mb-1">
               {t("nav.cv", "CV")}
@@ -170,7 +170,7 @@ export default function HomePage({ recentPosts }: HomePageProps) {
             </Link>
           </div>
 
-          <div className="bg-white rounded-lg shadow p-3 hover:shadow-md transition-shadow">
+          <div className="bg-white rounded-lg shadow-sm p-3 hover:shadow-md transition-shadow">
             <EnvelopeIcon className="h-6 w-6 text-steel-blue mb-2" />
             <h3 className="text-lg font-semibold text-steel-blue mb-1">
               {t("nav.contact", "Contact")}
@@ -210,7 +210,7 @@ export default function HomePage({ recentPosts }: HomePageProps) {
             {recentPosts.map((post) => (
               <div
                 key={post.slug}
-                className="bg-white rounded-lg shadow p-3 hover:shadow-md transition-shadow"
+                className="bg-white rounded-lg shadow-sm p-3 hover:shadow-md transition-shadow"
               >
                 <h3 className="text-xl font-semibold text-steel-blue mb-2">
                   <Link
@@ -241,7 +241,7 @@ export default function HomePage({ recentPosts }: HomePageProps) {
           <div className="mt-6 text-center">
             <Link
               href="/blog"
-              className="inline-block bg-steel-blue hover:bg-accent text-white font-medium py-2 px-6 rounded transition-colors"
+              className="inline-block bg-steel-blue hover:bg-accent text-white font-medium py-2 px-6 rounded-sm transition-colors"
             >
               {t("welcome.view_all_posts", "View All Posts")}
             </Link>

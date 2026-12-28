@@ -50,14 +50,14 @@ export default function LoginForm() {
   };
 
   return (
-    <div className="max-w-md mx-auto bg-white rounded-lg shadow p-4 sm:p-8">
+    <div className="max-w-md mx-auto bg-white rounded-lg shadow-sm p-4 sm:p-8">
       <h2 className="text-2xl font-bold text-accent mb-6">
         Admin Login
       </h2>
 
       <form onSubmit={handleSubmit} id="admin-login-form">
         {error && (
-          <div className="bg-red-100 text-red-700 p-3 rounded mb-4" role="alert">
+          <div className="bg-red-100 text-red-700 p-3 rounded-sm mb-4" role="alert">
             <span className="font-medium">Error: </span>{error}
           </div>
         )}
@@ -75,7 +75,7 @@ export default function LoginForm() {
             type="email"
             value={email}
             onChange={(e) => setEmail(e.target.value)}
-            className="w-full px-3 py-3 border border-gray-300 rounded-md focus:outline-none focus:ring-steel-blue focus:border-steel-blue"
+            className="w-full px-3 py-3 border border-gray-300 rounded-md focus:outline-hidden focus:ring-steel-blue focus:border-steel-blue"
             required
             autoComplete="email"
             inputMode="email"
@@ -99,7 +99,7 @@ export default function LoginForm() {
             type="password"
             value={password}
             onChange={(e) => setPassword(e.target.value)}
-            className="w-full px-3 py-3 border border-gray-300 rounded-md focus:outline-none focus:ring-steel-blue focus:border-steel-blue"
+            className="w-full px-3 py-3 border border-gray-300 rounded-md focus:outline-hidden focus:ring-steel-blue focus:border-steel-blue"
             required
             autoComplete="current-password"
             aria-label="Password"
@@ -117,7 +117,7 @@ export default function LoginForm() {
           disabled={loading}
           className={`
             w-full h-12 bg-steel-blue hover:bg-accent text-white font-medium py-3 px-4 rounded
-            transition-colors focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-steel-blue
+            transition-colors focus:outline-hidden focus:ring-2 focus:ring-offset-2 focus:ring-steel-blue
             ${loading ? 'opacity-70 cursor-not-allowed' : ''}
             text-base sm:text-lg
           `}

@@ -84,7 +84,7 @@ export default function CVAdminPage() {
             <p className="text-red-700">{error}</p>
             <button
               onClick={() => router.reload()}
-              className="mt-2 text-sm text-white bg-red-600 px-3 py-1 rounded hover:bg-red-700"
+              className="mt-2 text-sm text-white bg-red-600 px-3 py-1 rounded-sm hover:bg-red-700"
             >
               Retry
             </button>

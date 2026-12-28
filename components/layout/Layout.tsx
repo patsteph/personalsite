@@ -95,7 +95,7 @@ export default function Layout({
         {/* Main content area (75% width on medium+ screens) */}
         <main className="md:col-span-3 flex flex-col min-h-screen">
           {/* Main content */}
-          <div className="flex-grow p-6 md:p-8 text-gray-800">
+          <div className="grow p-6 md:p-8 text-gray-800">
             {children}
           </div>
           

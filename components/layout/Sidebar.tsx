@@ -58,7 +58,7 @@ export default function Sidebar({ currentSection }: SidebarProps) {
       </div>
       
       {/* Navigation */}
-      <nav className="flex-grow mb-8">
+      <nav className="grow mb-8">
         <ul className="space-y-2">
           {navItems.map(({ section, label, href }) => (
             <li key={section}>

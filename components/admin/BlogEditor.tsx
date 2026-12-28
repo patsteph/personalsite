@@ -8,7 +8,7 @@ import { getAuth } from "firebase/auth";
 const SimpleMDEditor = dynamic(() => import("./SimpleMDEditor"), {
   ssr: false,
   loading: () => (
-    <div className="h-64 w-full bg-gray-100 animate-pulse rounded"></div>
+    <div className="h-64 w-full bg-gray-100 animate-pulse rounded-sm"></div>
   ),
 });
 
@@ -317,7 +317,7 @@ export default function BlogEditor({ initialPost, onSave }: BlogEditorProps) {
     <form onSubmit={handleSubmit} className="space-y-6">
       {/* General error message */}
       {errors.form && (
-        <div className="p-4 bg-red-100 border border-red-400 text-red-700 rounded">
+        <div className="p-4 bg-red-100 border border-red-400 text-red-700 rounded-sm">
           {errors.form}
         </div>
       )}
@@ -340,7 +340,7 @@ export default function BlogEditor({ initialPost, onSave }: BlogEditorProps) {
             onBlur={() => !post.slug && generateSlug()}
             className={`w-full px-4 py-2 border ${
               errors.title ? "border-red-500" : "border-gray-300"
-            } rounded-md focus:outline-none focus:ring-2 focus:ring-indigo-500`}
+            } rounded-md focus:outline-hidden focus:ring-2 focus:ring-indigo-500`}
           />
           {errors.title && (
             <p className="mt-1 text-sm text-red-500">{errors.title}</p>
@@ -362,9 +362,9 @@ export default function BlogEditor({ initialPost, onSave }: BlogEditorProps) {
               name="slug"
               value={post.slug}
               onChange={handleChange}
-              className={`flex-grow px-4 py-2 border ${
+              className={`grow px-4 py-2 border ${
                 errors.slug ? "border-red-500" : "border-gray-300"
-              } rounded-l-md focus:outline-none focus:ring-2 focus:ring-indigo-500`}
+              } rounded-l-md focus:outline-hidden focus:ring-2 focus:ring-indigo-500`}
             />
             <button
               type="button"
@@ -400,7 +400,7 @@ export default function BlogEditor({ initialPost, onSave }: BlogEditorProps) {
             rows={3}
             className={`w-full px-4 py-2 border ${
               errors.summary ? "border-red-500" : "border-gray-300"
-            } rounded-md focus:outline-none focus:ring-2 focus:ring-indigo-500`}
+            } rounded-md focus:outline-hidden focus:ring-2 focus:ring-indigo-500`}
           />
           {errors.summary && (
             <p className="mt-1 text-sm text-red-500">{errors.summary}</p>
@@ -509,7 +509,7 @@ export default function BlogEditor({ initialPost, onSave }: BlogEditorProps) {
               <img
                 src={post.coverImage}
                 alt="Cover preview"
-                className="h-24 w-auto object-cover rounded border border-gray-300"
+                className="h-24 w-auto object-cover rounded-sm border border-gray-300"
               />
             </div>
           )}
@@ -529,7 +529,7 @@ export default function BlogEditor({ initialPost, onSave }: BlogEditorProps) {
             value={tagsInput}
             onChange={handleTagsChange}
             placeholder="technology, programming, web development"
-            className="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-indigo-500"
+            className="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-hidden focus:ring-2 focus:ring-indigo-500"
           />
           <p className="mt-1 text-xs text-gray-500">
             Separate tags with commas
@@ -582,7 +582,7 @@ export default function BlogEditor({ initialPost, onSave }: BlogEditorProps) {
               name="published"
               checked={post.published || false}
               onChange={handleCheckboxChange}
-              className="h-4 w-4 text-indigo-600 focus:ring-indigo-500 border-gray-300 rounded"
+              className="h-4 w-4 text-indigo-600 focus:ring-indigo-500 border-gray-300 rounded-sm"
             />
             <label
               htmlFor="published"
@@ -604,7 +604,7 @@ export default function BlogEditor({ initialPost, onSave }: BlogEditorProps) {
         <button
           type="submit"
           disabled={isSubmitting}
-          className={`px-6 py-2 bg-indigo-600 text-white rounded-md hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2 ${
+          className={`px-6 py-2 bg-indigo-600 text-white rounded-md hover:bg-indigo-700 focus:outline-hidden focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2 ${
             isSubmitting ? "opacity-70 cursor-not-allowed" : ""
           }`}
         >

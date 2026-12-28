@@ -202,7 +202,7 @@ export default function ExperienceEditor({ experience, onChange }: ExperienceEdi
                           name="title"
                           value={exp.title}
                           onChange={(e) => handleInputChange(e, index)}
-                          className="shadow-sm focus:ring-indigo-500 focus:border-indigo-500 block w-full sm:text-sm border border-gray-300 rounded-md p-2"
+                          className="shadow-xs focus:ring-indigo-500 focus:border-indigo-500 block w-full sm:text-sm border border-gray-300 rounded-md p-2"
                           required
                         />
                       </div>
@@ -217,7 +217,7 @@ export default function ExperienceEditor({ experience, onChange }: ExperienceEdi
                           name="company"
                           value={exp.company}
                           onChange={(e) => handleInputChange(e, index)}
-                          className="shadow-sm focus:ring-indigo-500 focus:border-indigo-500 block w-full sm:text-sm border border-gray-300 rounded-md p-2"
+                          className="shadow-xs focus:ring-indigo-500 focus:border-indigo-500 block w-full sm:text-sm border border-gray-300 rounded-md p-2"
                           required
                         />
                       </div>
@@ -232,7 +232,7 @@ export default function ExperienceEditor({ experience, onChange }: ExperienceEdi
                           name="location"
                           value={exp.location}
                           onChange={(e) => handleInputChange(e, index)}
-                          className="shadow-sm focus:ring-indigo-500 focus:border-indigo-500 block w-full sm:text-sm border border-gray-300 rounded-md p-2"
+                          className="shadow-xs focus:ring-indigo-500 focus:border-indigo-500 block w-full sm:text-sm border border-gray-300 rounded-md p-2"
                         />
                       </div>
                       
@@ -246,7 +246,7 @@ export default function ExperienceEditor({ experience, onChange }: ExperienceEdi
                           name="period"
                           value={exp.period}
                           onChange={(e) => handleInputChange(e, index)}
-                          className="shadow-sm focus:ring-indigo-500 focus:border-indigo-500 block w-full sm:text-sm border border-gray-300 rounded-md p-2"
+                          className="shadow-xs focus:ring-indigo-500 focus:border-indigo-500 block w-full sm:text-sm border border-gray-300 rounded-md p-2"
                           required
                         />
                       </div>
@@ -262,7 +262,7 @@ export default function ExperienceEditor({ experience, onChange }: ExperienceEdi
                         rows={3}
                         value={exp.description}
                         onChange={(e) => handleInputChange(e, index)}
-                        className="shadow-sm focus:ring-indigo-500 focus:border-indigo-500 block w-full sm:text-sm border border-gray-300 rounded-md p-2"
+                        className="shadow-xs focus:ring-indigo-500 focus:border-indigo-500 block w-full sm:text-sm border border-gray-300 rounded-md p-2"
                       />
                     </div>
                     
@@ -275,7 +275,7 @@ export default function ExperienceEditor({ experience, onChange }: ExperienceEdi
                         rows={4}
                         value={(exp.achievements || []).join('\n')}
                         onChange={(e) => handleListChange(e.target.value, 'achievements', index)}
-                        className="shadow-sm focus:ring-indigo-500 focus:border-indigo-500 block w-full sm:text-sm border border-gray-300 rounded-md p-2"
+                        className="shadow-xs focus:ring-indigo-500 focus:border-indigo-500 block w-full sm:text-sm border border-gray-300 rounded-md p-2"
                         placeholder="Reduced costs by 20%..."
                       />
                     </div>
@@ -289,7 +289,7 @@ export default function ExperienceEditor({ experience, onChange }: ExperienceEdi
                         rows={3}
                         value={(exp.technologies || []).join('\n')}
                         onChange={(e) => handleListChange(e.target.value, 'technologies', index)}
-                        className="shadow-sm focus:ring-indigo-500 focus:border-indigo-500 block w-full sm:text-sm border border-gray-300 rounded-md p-2"
+                        className="shadow-xs focus:ring-indigo-500 focus:border-indigo-500 block w-full sm:text-sm border border-gray-300 rounded-md p-2"
                         placeholder="React, Node.js, AWS..."
                       />
                     </div>
@@ -316,7 +316,7 @@ export default function ExperienceEditor({ experience, onChange }: ExperienceEdi
               name="title"
               value={newExperience.title}
               onChange={(e) => handleInputChange(e, null)}
-              className="shadow-sm focus:ring-indigo-500 focus:border-indigo-500 block w-full sm:text-sm border border-gray-300 rounded-md p-2"
+              className="shadow-xs focus:ring-indigo-500 focus:border-indigo-500 block w-full sm:text-sm border border-gray-300 rounded-md p-2"
               required
             />
           </div>
@@ -331,7 +331,7 @@ export default function ExperienceEditor({ experience, onChange }: ExperienceEdi
               name="company"
               value={newExperience.company}
               onChange={(e) => handleInputChange(e, null)}
-              className="shadow-sm focus:ring-indigo-500 focus:border-indigo-500 block w-full sm:text-sm border border-gray-300 rounded-md p-2"
+              className="shadow-xs focus:ring-indigo-500 focus:border-indigo-500 block w-full sm:text-sm border border-gray-300 rounded-md p-2"
               required
             />
           </div>
@@ -346,7 +346,7 @@ export default function ExperienceEditor({ experience, onChange }: ExperienceEdi
               name="location"
               value={newExperience.location}
               onChange={(e) => handleInputChange(e, null)}
-              className="shadow-sm focus:ring-indigo-500 focus:border-indigo-500 block w-full sm:text-sm border border-gray-300 rounded-md p-2"
+              className="shadow-xs focus:ring-indigo-500 focus:border-indigo-500 block w-full sm:text-sm border border-gray-300 rounded-md p-2"
             />
           </div>
           
@@ -360,7 +360,7 @@ export default function ExperienceEditor({ experience, onChange }: ExperienceEdi
               name="period"
               value={newExperience.period}
               onChange={(e) => handleInputChange(e, null)}
-              className="shadow-sm focus:ring-indigo-500 focus:border-indigo-500 block w-full sm:text-sm border border-gray-300 rounded-md p-2"
+              className="shadow-xs focus:ring-indigo-500 focus:border-indigo-500 block w-full sm:text-sm border border-gray-300 rounded-md p-2"
               required
             />
           </div>
@@ -376,7 +376,7 @@ export default function ExperienceEditor({ experience, onChange }: ExperienceEdi
             rows={3}
             value={newExperience.description}
             onChange={(e) => handleInputChange(e, null)}
-            className="shadow-sm focus:ring-indigo-500 focus:border-indigo-500 block w-full sm:text-sm border border-gray-300 rounded-md p-2"
+            className="shadow-xs focus:ring-indigo-500 focus:border-indigo-500 block w-full sm:text-sm border border-gray-300 rounded-md p-2"
           />
         </div>
         
@@ -389,7 +389,7 @@ export default function ExperienceEditor({ experience, onChange }: ExperienceEdi
             rows={4}
             value={(newExperience.achievements || []).join('\n')}
             onChange={(e) => handleListChange(e.target.value, 'achievements', null)}
-            className="shadow-sm focus:ring-indigo-500 focus:border-indigo-500 block w-full sm:text-sm border border-gray-300 rounded-md p-2"
+            className="shadow-xs focus:ring-indigo-500 focus:border-indigo-500 block w-full sm:text-sm border border-gray-300 rounded-md p-2"
             placeholder="Reduced costs by 20%..."
           />
         </div>
@@ -403,7 +403,7 @@ export default function ExperienceEditor({ experience, onChange }: ExperienceEdi
             rows={3}
             value={(newExperience.technologies || []).join('\n')}
             onChange={(e) => handleListChange(e.target.value, 'technologies', null)}
-            className="shadow-sm focus:ring-indigo-500 focus:border-indigo-500 block w-full sm:text-sm border border-gray-300 rounded-md p-2"
+            className="shadow-xs focus:ring-indigo-500 focus:border-indigo-500 block w-full sm:text-sm border border-gray-300 rounded-md p-2"
             placeholder="React, Node.js, AWS..."
           />
         </div>
@@ -412,7 +412,7 @@ export default function ExperienceEditor({ experience, onChange }: ExperienceEdi
           <button
             type="button"
             onClick={handleAdd}
-            className="inline-flex items-center px-4 py-2 border border-transparent text-sm font-medium rounded-md shadow-sm text-white bg-indigo-600 hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500"
+            className="inline-flex items-center px-4 py-2 border border-transparent text-sm font-medium rounded-md shadow-xs text-white bg-indigo-600 hover:bg-indigo-700 focus:outline-hidden focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500"
           >
             Add Experience
           </button>

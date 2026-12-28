@@ -167,7 +167,7 @@ export default function SignalForm({ initialData, onSubmit, onCancel, isSubmitti
             required
             value={title}
             onChange={(e) => setTitle(e.target.value)}
-            className="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-steel-blue focus:ring-steel-blue sm:text-sm"
+            className="mt-1 block w-full rounded-md border-gray-300 shadow-xs focus:border-steel-blue focus:ring-steel-blue sm:text-sm"
           />
         </div>
         
@@ -181,7 +181,7 @@ export default function SignalForm({ initialData, onSubmit, onCancel, isSubmitti
             rows={4}
             value={description}
             onChange={(e) => setDescription(e.target.value)}
-            className="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-steel-blue focus:ring-steel-blue sm:text-sm"
+            className="mt-1 block w-full rounded-md border-gray-300 shadow-xs focus:border-steel-blue focus:ring-steel-blue sm:text-sm"
           />
         </div>
         
@@ -195,7 +195,7 @@ export default function SignalForm({ initialData, onSubmit, onCancel, isSubmitti
             required
             value={url}
             onChange={(e) => setUrl(e.target.value)}
-            className="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-steel-blue focus:ring-steel-blue sm:text-sm"
+            className="mt-1 block w-full rounded-md border-gray-300 shadow-xs focus:border-steel-blue focus:ring-steel-blue sm:text-sm"
           />
         </div>
         
@@ -208,7 +208,7 @@ export default function SignalForm({ initialData, onSubmit, onCancel, isSubmitti
             id="imageUrl"
             value={imageUrl}
             onChange={(e) => setImageUrl(e.target.value)}
-            className="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-steel-blue focus:ring-steel-blue sm:text-sm"
+            className="mt-1 block w-full rounded-md border-gray-300 shadow-xs focus:border-steel-blue focus:ring-steel-blue sm:text-sm"
           />
         </div>
         
@@ -219,7 +219,7 @@ export default function SignalForm({ initialData, onSubmit, onCancel, isSubmitti
               id="featured"
               checked={featured}
               onChange={(e) => setFeatured(e.target.checked)}
-              className="h-4 w-4 rounded border-gray-300 text-steel-blue focus:ring-steel-blue"
+              className="h-4 w-4 rounded-sm border-gray-300 text-steel-blue focus:ring-steel-blue"
             />
             <label htmlFor="featured" className="ml-2 block text-sm text-gray-700">
               Featured (will be highlighted on the page)
@@ -237,7 +237,7 @@ export default function SignalForm({ initialData, onSubmit, onCancel, isSubmitti
                 id="shareToLinkedIn"
                 checked={shareToLinkedIn}
                 onChange={(e) => setShareToLinkedIn(e.target.checked)}
-                className="h-4 w-4 rounded border-gray-300 text-indigo-600 focus:ring-indigo-500"
+                className="h-4 w-4 rounded-sm border-gray-300 text-indigo-600 focus:ring-indigo-500"
               />
               <label htmlFor="shareToLinkedIn" className="ml-2 block text-sm text-gray-700">
                 LinkedIn
@@ -250,7 +250,7 @@ export default function SignalForm({ initialData, onSubmit, onCancel, isSubmitti
                 id="shareToTwitter"
                 checked={shareToTwitter}
                 onChange={(e) => setShareToTwitter(e.target.checked)}
-                className="h-4 w-4 rounded border-gray-300 text-sky-600 focus:ring-sky-500"
+                className="h-4 w-4 rounded-sm border-gray-300 text-sky-600 focus:ring-sky-500"
               />
               <label htmlFor="shareToTwitter" className="ml-2 block text-sm text-gray-700">
                 Twitter
@@ -263,7 +263,7 @@ export default function SignalForm({ initialData, onSubmit, onCancel, isSubmitti
                 id="shareToBlueSky"
                 checked={shareToBlueSky}
                 onChange={(e) => setShareToBlueSky(e.target.checked)}
-                className="h-4 w-4 rounded border-gray-300 text-blue-600 focus:ring-blue-500"
+                className="h-4 w-4 rounded-sm border-gray-300 text-blue-600 focus:ring-blue-500"
               />
               <label htmlFor="shareToBlueSky" className="ml-2 block text-sm text-gray-700">
                 BlueSky
@@ -284,7 +284,7 @@ export default function SignalForm({ initialData, onSubmit, onCancel, isSubmitti
             id="affiliateCode"
             value={affiliateCode}
             onChange={(e) => setAffiliateCode(e.target.value)}
-            className="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-steel-blue focus:ring-steel-blue sm:text-sm"
+            className="mt-1 block w-full rounded-md border-gray-300 shadow-xs focus:border-steel-blue focus:ring-steel-blue sm:text-sm"
           />
         </div>
         
@@ -292,7 +292,7 @@ export default function SignalForm({ initialData, onSubmit, onCancel, isSubmitti
           <label htmlFor="tags" className="block text-sm font-medium text-gray-700">
             Tags
           </label>
-          <div className="mt-1 flex rounded-md shadow-sm">
+          <div className="mt-1 flex rounded-md shadow-xs">
             <input
               type="text"
               id="tags"
@@ -347,7 +347,7 @@ export default function SignalForm({ initialData, onSubmit, onCancel, isSubmitti
               required
               value={publisher}
               onChange={(e) => setPublisher(e.target.value)}
-              className="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-steel-blue focus:ring-steel-blue sm:text-sm"
+              className="mt-1 block w-full rounded-md border-gray-300 shadow-xs focus:border-steel-blue focus:ring-steel-blue sm:text-sm"
             />
           </div>
           
@@ -360,7 +360,7 @@ export default function SignalForm({ initialData, onSubmit, onCancel, isSubmitti
               required
               value={frequency}
               onChange={(e) => setFrequency(e.target.value as Newsletter['frequency'])}
-              className="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-steel-blue focus:ring-steel-blue sm:text-sm"
+              className="mt-1 block w-full rounded-md border-gray-300 shadow-xs focus:border-steel-blue focus:ring-steel-blue sm:text-sm"
             >
               <option value="daily">Daily</option>
               <option value="weekly">Weekly</option>
@@ -379,7 +379,7 @@ export default function SignalForm({ initialData, onSubmit, onCancel, isSubmitti
               id="subscriptionUrl"
               value={subscriptionUrl}
               onChange={(e) => setSubscriptionUrl(e.target.value)}
-              className="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-steel-blue focus:ring-steel-blue sm:text-sm"
+              className="mt-1 block w-full rounded-md border-gray-300 shadow-xs focus:border-steel-blue focus:ring-steel-blue sm:text-sm"
               placeholder="Leave empty to use main URL"
             />
           </div>
@@ -393,7 +393,7 @@ export default function SignalForm({ initialData, onSubmit, onCancel, isSubmitti
               id="sampleUrl"
               value={sampleUrl}
               onChange={(e) => setSampleUrl(e.target.value)}
-              className="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-steel-blue focus:ring-steel-blue sm:text-sm"
+              className="mt-1 block w-full rounded-md border-gray-300 shadow-xs focus:border-steel-blue focus:ring-steel-blue sm:text-sm"
             />
           </div>
         </div>
@@ -414,7 +414,7 @@ export default function SignalForm({ initialData, onSubmit, onCancel, isSubmitti
               required
               value={author}
               onChange={(e) => setAuthor(e.target.value)}
-              className="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-steel-blue focus:ring-steel-blue sm:text-sm"
+              className="mt-1 block w-full rounded-md border-gray-300 shadow-xs focus:border-steel-blue focus:ring-steel-blue sm:text-sm"
             />
           </div>
           
@@ -428,7 +428,7 @@ export default function SignalForm({ initialData, onSubmit, onCancel, isSubmitti
               required
               value={source}
               onChange={(e) => setSource(e.target.value)}
-              className="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-steel-blue focus:ring-steel-blue sm:text-sm"
+              className="mt-1 block w-full rounded-md border-gray-300 shadow-xs focus:border-steel-blue focus:ring-steel-blue sm:text-sm"
             />
           </div>
           
@@ -442,7 +442,7 @@ export default function SignalForm({ initialData, onSubmit, onCancel, isSubmitti
               required
               value={publishDate}
               onChange={(e) => setPublishDate(e.target.value)}
-              className="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-steel-blue focus:ring-steel-blue sm:text-sm"
+              className="mt-1 block w-full rounded-md border-gray-300 shadow-xs focus:border-steel-blue focus:ring-steel-blue sm:text-sm"
             />
           </div>
           
@@ -456,7 +456,7 @@ export default function SignalForm({ initialData, onSubmit, onCancel, isSubmitti
               min="1"
               value={readingTime || ''}
               onChange={(e) => setReadingTime(e.target.value ? parseInt(e.target.value) : undefined)}
-              className="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-steel-blue focus:ring-steel-blue sm:text-sm"
+              className="mt-1 block w-full rounded-md border-gray-300 shadow-xs focus:border-steel-blue focus:ring-steel-blue sm:text-sm"
             />
           </div>
         </div>
@@ -467,14 +467,14 @@ export default function SignalForm({ initialData, onSubmit, onCancel, isSubmitti
         <button
           type="button"
           onClick={onCancel}
-          className="px-4 py-2 bg-white border border-gray-300 rounded-md shadow-sm text-sm font-medium text-gray-700 hover:bg-gray-50"
+          className="px-4 py-2 bg-white border border-gray-300 rounded-md shadow-xs text-sm font-medium text-gray-700 hover:bg-gray-50"
           disabled={isSubmitting}
         >
           Cancel
         </button>
         <button
           type="submit"
-          className="px-4 py-2 bg-steel-blue border border-transparent rounded-md shadow-sm text-sm font-medium text-white hover:bg-opacity-90"
+          className="px-4 py-2 bg-steel-blue border border-transparent rounded-md shadow-xs text-sm font-medium text-white hover:bg-opacity-90"
           disabled={isSubmitting}
         >
           {isSubmitting ? 'Saving...' : initialData ? 'Update Signal' : 'Create Signal'}

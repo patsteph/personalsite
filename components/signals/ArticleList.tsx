@@ -11,7 +11,7 @@ interface ArticleListProps {
 export default function ArticleList({ articles, onViewDetails }: ArticleListProps) {
   if (!articles || articles.length === 0) {
     return (
-      <div className="text-center py-10 bg-white rounded-lg shadow">
+      <div className="text-center py-10 bg-white rounded-lg shadow-sm">
         <h3 className="text-xl text-gray-500">No articles found</h3>
         <p className="text-gray-400 mt-2">Check back later for recommendations</p>
       </div>

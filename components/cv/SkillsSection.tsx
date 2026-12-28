@@ -13,7 +13,7 @@ export default function SkillsSection({ skills }: SkillsSectionProps) {
         {t('cv.skills', 'Skills')}
       </h2>
       
-      <div className="bg-white rounded-lg shadow p-6">
+      <div className="bg-white rounded-lg shadow-sm p-6">
         <div className="flex flex-wrap gap-2">
           {skills.map((skill, index) => (
             <span 

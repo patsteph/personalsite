@@ -112,7 +112,7 @@ const BlogAIAssistant: React.FC<BlogAIAssistantProps> = ({ content, onApplyChang
             <select
               value={selectedTask}
               onChange={(e) => setSelectedTask(e.target.value as AssistanceTask)}
-              className="mt-1 block w-full pl-3 pr-10 py-2 text-base border-gray-300 focus:outline-none focus:ring-blue-500 focus:border-blue-500 sm:text-sm rounded-md"
+              className="mt-1 block w-full pl-3 pr-10 py-2 text-base border-gray-300 focus:outline-hidden focus:ring-blue-500 focus:border-blue-500 sm:text-sm rounded-md"
               disabled={isProcessing}
             >
               {tasks.map((task) => (
@@ -130,7 +130,7 @@ const BlogAIAssistant: React.FC<BlogAIAssistantProps> = ({ content, onApplyChang
             <select
               value={aiProvider}
               onChange={(e) => setAiProvider(e.target.value as 'anthropic' | 'openai')}
-              className="mt-1 block w-full pl-3 pr-10 py-2 text-base border-gray-300 focus:outline-none focus:ring-blue-500 focus:border-blue-500 sm:text-sm rounded-md"
+              className="mt-1 block w-full pl-3 pr-10 py-2 text-base border-gray-300 focus:outline-hidden focus:ring-blue-500 focus:border-blue-500 sm:text-sm rounded-md"
               disabled={isProcessing}
             >
               <option value="anthropic">Anthropic (Claude)</option>
@@ -148,7 +148,7 @@ const BlogAIAssistant: React.FC<BlogAIAssistantProps> = ({ content, onApplyChang
             <select
               value={selectedTone}
               onChange={(e) => setSelectedTone(e.target.value)}
-              className="mt-1 block w-full pl-3 pr-10 py-2 text-base border-gray-300 focus:outline-none focus:ring-blue-500 focus:border-blue-500 sm:text-sm rounded-md"
+              className="mt-1 block w-full pl-3 pr-10 py-2 text-base border-gray-300 focus:outline-hidden focus:ring-blue-500 focus:border-blue-500 sm:text-sm rounded-md"
               disabled={isProcessing}
             >
               {toneOptions.map((tone: ToneOption) => (
@@ -169,7 +169,7 @@ const BlogAIAssistant: React.FC<BlogAIAssistantProps> = ({ content, onApplyChang
               type="text"
               value={expandFocus}
               onChange={(e) => setExpandFocus(e.target.value)}
-              className="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500 sm:text-sm"
+              className="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-xs focus:outline-hidden focus:ring-blue-500 focus:border-blue-500 sm:text-sm"
               placeholder="E.g., technical details, examples, benefits"
               disabled={isProcessing}
             />
@@ -187,7 +187,7 @@ const BlogAIAssistant: React.FC<BlogAIAssistantProps> = ({ content, onApplyChang
               max="10"
               value={titleCount}
               onChange={(e) => setTitleCount(parseInt(e.target.value))}
-              className="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500 sm:text-sm"
+              className="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-xs focus:outline-hidden focus:ring-blue-500 focus:border-blue-500 sm:text-sm"
               disabled={isProcessing}
             />
           </div>
@@ -202,7 +202,7 @@ const BlogAIAssistant: React.FC<BlogAIAssistantProps> = ({ content, onApplyChang
               type="text"
               value={seoKeywords}
               onChange={(e) => setSeoKeywords(e.target.value)}
-              className="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500 sm:text-sm"
+              className="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-xs focus:outline-hidden focus:ring-blue-500 focus:border-blue-500 sm:text-sm"
               placeholder="E.g., nextjs, react, web development"
               disabled={isProcessing}
             />
@@ -213,7 +213,7 @@ const BlogAIAssistant: React.FC<BlogAIAssistantProps> = ({ content, onApplyChang
           <button
             type="button" /* Changed from submit to button to avoid form submission */
             onClick={handleSubmit}
-            className="inline-flex items-center px-4 py-2 border border-transparent text-sm font-medium rounded-md shadow-sm text-white bg-blue-600 hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500"
+            className="inline-flex items-center px-4 py-2 border border-transparent text-sm font-medium rounded-md shadow-xs text-white bg-blue-600 hover:bg-blue-700 focus:outline-hidden focus:ring-2 focus:ring-offset-2 focus:ring-blue-500"
             disabled={isProcessing}
           >
             {isProcessing ? 'Processing...' : 'Process with AI'}
@@ -230,7 +230,7 @@ const BlogAIAssistant: React.FC<BlogAIAssistantProps> = ({ content, onApplyChang
           <div className="flex justify-end">
             <button
               onClick={handleApplyChanges}
-              className="inline-flex items-center px-4 py-2 border border-transparent text-sm font-medium rounded-md shadow-sm text-white bg-green-600 hover:bg-green-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-green-500"
+              className="inline-flex items-center px-4 py-2 border border-transparent text-sm font-medium rounded-md shadow-xs text-white bg-green-600 hover:bg-green-700 focus:outline-hidden focus:ring-2 focus:ring-offset-2 focus:ring-green-500"
             >
               Apply Changes
             </button>

@@ -17,7 +17,7 @@ type CVPreviewProps = {
 export default function CVPreview({ data, mode }: CVPreviewProps) {
   if (mode === 'standard') {
     return (
-      <div className="bg-white rounded-lg shadow p-6 max-h-[60vh] overflow-y-auto">
+      <div className="bg-white rounded-lg shadow-sm p-6 max-h-[60vh] overflow-y-auto">
         <div className="p-4 border-b border-gray-200 mb-4">
           <h3 className="text-lg font-medium text-gray-900">Standard CV Preview</h3>
           <p className="text-sm text-gray-500">This is how your CV will appear in the standard view.</p>
@@ -37,7 +37,7 @@ export default function CVPreview({ data, mode }: CVPreviewProps) {
   }
   
   return (
-    <div className="bg-white rounded-lg shadow p-6 max-h-[60vh] overflow-y-auto">
+    <div className="bg-white rounded-lg shadow-sm p-6 max-h-[60vh] overflow-y-auto">
       <div className="p-4 border-b border-gray-200 mb-4">
         <h3 className="text-lg font-medium text-gray-900">Interactive CV Preview</h3>
         <p className="text-sm text-gray-500">This is how your CV will appear in the interactive view.</p>

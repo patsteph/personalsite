@@ -96,7 +96,7 @@ export default function EducationEditor({ education, onChange }: EducationEditor
               id="education-institution"
               value={newEducation.institution}
               onChange={(e) => setNewEducation({ ...newEducation, institution: e.target.value })}
-              className="shadow-sm focus:ring-indigo-500 focus:border-indigo-500 block w-full sm:text-sm border border-gray-300 rounded-md p-2"
+              className="shadow-xs focus:ring-indigo-500 focus:border-indigo-500 block w-full sm:text-sm border border-gray-300 rounded-md p-2"
               required
             />
           </div>
@@ -110,7 +110,7 @@ export default function EducationEditor({ education, onChange }: EducationEditor
               id="education-degree"
               value={newEducation.degree}
               onChange={(e) => setNewEducation({ ...newEducation, degree: e.target.value })}
-              className="shadow-sm focus:ring-indigo-500 focus:border-indigo-500 block w-full sm:text-sm border border-gray-300 rounded-md p-2"
+              className="shadow-xs focus:ring-indigo-500 focus:border-indigo-500 block w-full sm:text-sm border border-gray-300 rounded-md p-2"
               required
             />
           </div>
@@ -126,7 +126,7 @@ export default function EducationEditor({ education, onChange }: EducationEditor
               id="education-location"
               value={newEducation.location || ''}
               onChange={(e) => setNewEducation({ ...newEducation, location: e.target.value })}
-              className="shadow-sm focus:ring-indigo-500 focus:border-indigo-500 block w-full sm:text-sm border border-gray-300 rounded-md p-2"
+              className="shadow-xs focus:ring-indigo-500 focus:border-indigo-500 block w-full sm:text-sm border border-gray-300 rounded-md p-2"
             />
           </div>
 
@@ -139,7 +139,7 @@ export default function EducationEditor({ education, onChange }: EducationEditor
               id="education-year"
               value={newEducation.year}
               onChange={(e) => setNewEducation({ ...newEducation, year: e.target.value })}
-              className="shadow-sm focus:ring-indigo-500 focus:border-indigo-500 block w-full sm:text-sm border border-gray-300 rounded-md p-2"
+              className="shadow-xs focus:ring-indigo-500 focus:border-indigo-500 block w-full sm:text-sm border border-gray-300 rounded-md p-2"
               required
             />
           </div>
@@ -159,14 +159,14 @@ export default function EducationEditor({ education, onChange }: EducationEditor
                     year: '',
                   });
                 }}
-                className="px-3 py-1 text-sm text-gray-700 bg-gray-200 rounded hover:bg-gray-300"
+                className="px-3 py-1 text-sm text-gray-700 bg-gray-200 rounded-sm hover:bg-gray-300"
               >
                 Cancel
               </button>
               <button
                 type="button"
                 onClick={() => handleUpdateEducation(editIndex)}
-                className="px-3 py-1 text-sm text-white bg-indigo-600 rounded hover:bg-indigo-700"
+                className="px-3 py-1 text-sm text-white bg-indigo-600 rounded-sm hover:bg-indigo-700"
               >
                 Update Education
               </button>
@@ -175,7 +175,7 @@ export default function EducationEditor({ education, onChange }: EducationEditor
             <button
               type="button"
               onClick={handleAddEducation}
-              className="px-3 py-1 text-sm text-white bg-indigo-600 rounded hover:bg-indigo-700"
+              className="px-3 py-1 text-sm text-white bg-indigo-600 rounded-sm hover:bg-indigo-700"
             >
               Add Education
             </button>
@@ -191,7 +191,7 @@ export default function EducationEditor({ education, onChange }: EducationEditor
           </h3>
 
           <div className="bg-white rounded-md border border-gray-200 overflow-hidden">
-            <div className="grid grid-cols-[1fr,1fr,1fr,auto] gap-2 px-4 py-2 bg-gray-100 text-sm font-medium text-gray-700">
+            <div className="grid grid-cols-[1fr_1fr_1fr_auto] gap-2 px-4 py-2 bg-gray-100 text-sm font-medium text-gray-700">
               <div>Institution</div>
               <div>Degree</div>
               <div>Year</div>
@@ -200,7 +200,7 @@ export default function EducationEditor({ education, onChange }: EducationEditor
 
             <div className="divide-y divide-gray-200">
               {education.map((edu, index) => (
-                <div key={index} className="grid grid-cols-[1fr,1fr,1fr,auto] gap-2 px-4 py-3 items-center">
+                <div key={index} className="grid grid-cols-[1fr_1fr_1fr_auto] gap-2 px-4 py-3 items-center">
                   <div className="text-gray-900">{edu.institution}</div>
                   <div className="text-gray-900">{edu.degree}</div>
                   <div className="text-gray-600">{edu.year}</div>

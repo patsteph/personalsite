@@ -74,9 +74,9 @@ export default function InteractiveResumePage({ cvData }: InteractiveResumeProps
         </div>
         
         {/* Under Construction Banner */}
-        <div className="mb-8 bg-yellow-100 border-l-4 border-yellow-500 p-4 rounded">
+        <div className="mb-8 bg-yellow-100 border-l-4 border-yellow-500 p-4 rounded-sm">
           <div className="flex items-center">
-            <svg xmlns="http://www.w3.org/2000/svg" className="h-6 w-6 text-yellow-600 mr-3 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <svg xmlns="http://www.w3.org/2000/svg" className="h-6 w-6 text-yellow-600 mr-3 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
             </svg>
             <div>
@@ -94,7 +94,7 @@ export default function InteractiveResumePage({ cvData }: InteractiveResumeProps
           transition={{ delay: 0.2 }}
         >
           <div className="flex flex-col md:flex-row gap-6 items-center">
-            <div className="w-32 h-32 rounded-full overflow-hidden flex-shrink-0 border-4 border-light-accent">
+            <div className="w-32 h-32 rounded-full overflow-hidden shrink-0 border-4 border-light-accent">
               <Image 
                 src="/images/profile.jpg" 
                 alt="Profile" 
@@ -334,7 +334,7 @@ export default function InteractiveResumePage({ cvData }: InteractiveResumeProps
                     onClick={() => handleTestimonialView(index)}
                   >
                     <div className="flex items-start">
-                      <div className="flex-shrink-0 mr-4">
+                      <div className="shrink-0 mr-4">
                         {testimonial.image ? (
                           <Image 
                             src={testimonial.image} 

@@ -44,7 +44,7 @@ export default function CVPage({ cvData }: CVPageProps) {
         <h1 className="text-3xl md:text-4xl font-bold text-accent">
           {t('cv.title', 'Curriculum Vitae')}
         </h1>
-        <Link href="/interactive-resume" className="inline-block bg-accent hover:bg-steel-blue text-white font-medium py-2 px-4 rounded transition-colors">
+        <Link href="/interactive-resume" className="inline-block bg-accent hover:bg-steel-blue text-white font-medium py-2 px-4 rounded-sm transition-colors">
           {t('cv.interactive_view', 'Interactive View')}
           <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5 ml-1 inline" fill="none" viewBox="0 0 24 24" stroke="currentColor">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
@@ -53,7 +53,7 @@ export default function CVPage({ cvData }: CVPageProps) {
       </div>
       
       {/* Visual Career Journey Link - Compact Version */}
-      <div className="mb-4 bg-white rounded-lg shadow p-3 text-center">
+      <div className="mb-4 bg-white rounded-lg shadow-sm p-3 text-center">
         <h2 className="text-lg font-bold text-accent mb-1">Visual Career Journey</h2>
         <div className="flex items-center justify-between">
           <p className="text-steel-blue text-sm ml-2">Timeline visualization of my professional path</p>
@@ -132,7 +132,7 @@ export default function CVPage({ cvData }: CVPageProps) {
       {cvData.publications && cvData.publications.length > 0 && (
         <section className="mb-8">
           <h2 className="text-2xl font-bold text-accent mb-4">Publications</h2>
-          <div className="bg-white rounded-lg shadow p-6">
+          <div className="bg-white rounded-lg shadow-sm p-6">
             <ul className="space-y-3">
               {cvData.publications.map((pub, index) => (
                 <li key={index}>
@@ -149,7 +149,7 @@ export default function CVPage({ cvData }: CVPageProps) {
       {cvData.languages && cvData.languages.length > 0 && (
         <section className="mb-8">
           <h2 className="text-2xl font-bold text-accent mb-4">Languages</h2>
-          <div className="bg-white rounded-lg shadow p-6">
+          <div className="bg-white rounded-lg shadow-sm p-6">
             <div className="flex flex-wrap gap-4">
               {cvData.languages.map((lang, index) => (
                 <div key={index} className="bg-light-accent rounded-lg px-4 py-2">
@@ -167,7 +167,7 @@ export default function CVPage({ cvData }: CVPageProps) {
         <a
           href="/files/cv.pdf"
           download
-          className="inline-block bg-steel-blue hover:bg-accent text-white font-medium py-2 px-6 rounded transition-colors"
+          className="inline-block bg-steel-blue hover:bg-accent text-white font-medium py-2 px-6 rounded-sm transition-colors"
         >
           {t('cv.download', 'Download CV')}
           <svg xmlns="http://www.w3.org/2000/svg" className="h-4 w-4 ml-1 inline" fill="none" viewBox="0 0 24 24" stroke="currentColor">

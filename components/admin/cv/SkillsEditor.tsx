@@ -106,7 +106,7 @@ export default function SkillsEditor({ skills, onChange }: SkillsEditorProps) {
               id="skill-name"
               value={newSkill.name}
               onChange={(e) => setNewSkill({ ...newSkill, name: e.target.value })}
-              className="shadow-sm focus:ring-indigo-500 focus:border-indigo-500 block w-full sm:text-sm border border-gray-300 rounded-md p-2"
+              className="shadow-xs focus:ring-indigo-500 focus:border-indigo-500 block w-full sm:text-sm border border-gray-300 rounded-md p-2"
               required
             />
           </div>
@@ -119,7 +119,7 @@ export default function SkillsEditor({ skills, onChange }: SkillsEditorProps) {
               id="skill-category"
               value={newSkill.category}
               onChange={(e) => setNewSkill({ ...newSkill, category: e.target.value })}
-              className="shadow-sm focus:ring-indigo-500 focus:border-indigo-500 block w-full sm:text-sm border border-gray-300 rounded-md p-2"
+              className="shadow-xs focus:ring-indigo-500 focus:border-indigo-500 block w-full sm:text-sm border border-gray-300 rounded-md p-2"
               required
             >
               <option value="">Select a category</option>
@@ -160,7 +160,7 @@ export default function SkillsEditor({ skills, onChange }: SkillsEditorProps) {
             id="skill-description"
             value={newSkill.description || ''}
             onChange={(e) => setNewSkill({ ...newSkill, description: e.target.value })}
-            className="shadow-sm focus:ring-indigo-500 focus:border-indigo-500 block w-full sm:text-sm border border-gray-300 rounded-md p-2"
+            className="shadow-xs focus:ring-indigo-500 focus:border-indigo-500 block w-full sm:text-sm border border-gray-300 rounded-md p-2"
             rows={2}
           />
         </div>
@@ -174,7 +174,7 @@ export default function SkillsEditor({ skills, onChange }: SkillsEditorProps) {
             id="skill-years"
             value={newSkill.years || ''}
             onChange={(e) => setNewSkill({ ...newSkill, years: parseInt(e.target.value) || undefined })}
-            className="shadow-sm focus:ring-indigo-500 focus:border-indigo-500 block w-full sm:text-sm border border-gray-300 rounded-md p-2"
+            className="shadow-xs focus:ring-indigo-500 focus:border-indigo-500 block w-full sm:text-sm border border-gray-300 rounded-md p-2"
             min="0"
           />
         </div>
@@ -192,14 +192,14 @@ export default function SkillsEditor({ skills, onChange }: SkillsEditorProps) {
                     proficiency: 1,
                   });
                 }}
-                className="px-3 py-1 text-sm text-gray-700 bg-gray-200 rounded hover:bg-gray-300"
+                className="px-3 py-1 text-sm text-gray-700 bg-gray-200 rounded-sm hover:bg-gray-300"
               >
                 Cancel
               </button>
               <button
                 type="button"
                 onClick={() => handleUpdateSkill(editIndex)}
-                className="px-3 py-1 text-sm text-white bg-indigo-600 rounded hover:bg-indigo-700"
+                className="px-3 py-1 text-sm text-white bg-indigo-600 rounded-sm hover:bg-indigo-700"
               >
                 Update Skill
               </button>
@@ -208,7 +208,7 @@ export default function SkillsEditor({ skills, onChange }: SkillsEditorProps) {
             <button
               type="button"
               onClick={handleAddSkill}
-              className="px-3 py-1 text-sm text-white bg-indigo-600 rounded hover:bg-indigo-700"
+              className="px-3 py-1 text-sm text-white bg-indigo-600 rounded-sm hover:bg-indigo-700"
             >
               Add Skill
             </button>
@@ -224,7 +224,7 @@ export default function SkillsEditor({ skills, onChange }: SkillsEditorProps) {
           </h3>
 
           <div className="bg-white rounded-md border border-gray-200 overflow-hidden">
-            <div className="grid grid-cols-[1fr,1fr,100px,auto] gap-2 px-4 py-2 bg-gray-100 text-sm font-medium text-gray-700">
+            <div className="grid grid-cols-[1fr_1fr_100px_auto] gap-2 px-4 py-2 bg-gray-100 text-sm font-medium text-gray-700">
               <div>Name</div>
               <div>Category</div>
               <div>Proficiency</div>
@@ -233,7 +233,7 @@ export default function SkillsEditor({ skills, onChange }: SkillsEditorProps) {
 
             <div className="divide-y divide-gray-200">
               {skills.map((skill, index) => (
-                <div key={index} className="grid grid-cols-[1fr,1fr,100px,auto] gap-2 px-4 py-3 items-center">
+                <div key={index} className="grid grid-cols-[1fr_1fr_100px_auto] gap-2 px-4 py-3 items-center">
                   <div className="text-gray-900">{skill.name}</div>
                   <div className="text-gray-600">{skill.category}</div>
                   <div>

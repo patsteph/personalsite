@@ -143,7 +143,7 @@ export default function BooksFilter({ onFilterChange, className = '' }: FilterPr
         <input
           type="text"
           placeholder="Search books..."
-          className="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-indigo-500"
+          className="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-hidden focus:ring-2 focus:ring-indigo-500"
           value={search}
           onChange={(e) => {
             const newValue = e.target.value;
@@ -221,7 +221,7 @@ export default function BooksFilter({ onFilterChange, className = '' }: FilterPr
       <div className="mb-4">
         <h3 className="text-lg font-medium mb-2">Status</h3>
         <select
-          className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-indigo-500"
+          className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-hidden focus:ring-2 focus:ring-indigo-500"
           value={statusFilter}
           onChange={(e) => updateStatusFilter(e.target.value)}
         >
@@ -236,7 +236,7 @@ export default function BooksFilter({ onFilterChange, className = '' }: FilterPr
       <div className="mb-4">
         <h3 className="text-lg font-medium mb-2">Categories</h3>
         <select
-          className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-indigo-500"
+          className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-hidden focus:ring-2 focus:ring-indigo-500"
           value={categoryFilter}
           onChange={(e) => updateCategoryFilter(e.target.value)}
         >
@@ -251,7 +251,7 @@ export default function BooksFilter({ onFilterChange, className = '' }: FilterPr
       <div className="mb-4">
         <h3 className="text-lg font-medium mb-2">Rating</h3>
         <select
-          className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-indigo-500"
+          className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-hidden focus:ring-2 focus:ring-indigo-500"
           value={ratingFilter}
           onChange={(e) => updateRatingFilter(e.target.value)}
         >

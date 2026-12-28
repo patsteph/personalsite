@@ -16,7 +16,7 @@ export default function ExperienceSection({ experience }: ExperienceSectionProps
       
       <div className="space-y-4">
         {experience.map((job, index) => (
-          <div key={index} className="bg-white rounded-lg shadow p-6">
+          <div key={index} className="bg-white rounded-lg shadow-sm p-6">
             <h3 className="text-xl font-semibold text-steel-blue">{job.title}</h3>
             <div className="text-gray-600 mb-2">
               {job.company} | {job.location} | {job.period}

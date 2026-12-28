@@ -77,7 +77,7 @@ export default function AdminLayout({ children, loading = false, loadingMessage,
                   } group flex items-center px-4 py-3 text-sm rounded-md transition-all duration-150 ease-in-out`}
                 >
                   <item.icon 
-                    className={`mr-3 h-5 w-5 flex-shrink-0 ${active ? item.color : 'text-gray-400 group-hover:text-gray-500'}`} 
+                    className={`mr-3 h-5 w-5 shrink-0 ${active ? item.color : 'text-gray-400 group-hover:text-gray-500'}`} 
                     aria-hidden="true" 
                   />
                   <span className={active ? item.color : ''}>{item.name}</span>
@@ -91,7 +91,7 @@ export default function AdminLayout({ children, loading = false, loadingMessage,
       {/* Main content */}
       <div className="pl-64">
         {/* Header with page title */}
-        <div className="bg-white shadow-sm">
+        <div className="bg-white shadow-xs">
           <div className="px-8 py-6">
             <h1 className="text-2xl font-semibold text-gray-900">{currentPageTitle}</h1>
           </div>

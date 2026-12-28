@@ -14,7 +14,7 @@ export default function TrainingSection({ certifications }: TrainingSectionProps
         {t('cv.training', 'Training & Certification')}
       </h2>
       
-      <div className="bg-white rounded-lg shadow p-6">
+      <div className="bg-white rounded-lg shadow-sm p-6">
         <div className="space-y-3">
           {certifications.map((cert, index) => (
             <div key={index} className="flex flex-col">

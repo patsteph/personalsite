@@ -119,7 +119,7 @@ export default function SignalDetail({ signal, onClose }: SignalDetailProps) {
               onClick={handleActionClick}
               className={`px-6 py-3 rounded-lg text-white font-medium ${
                 isNewsletter(signal) ? 'bg-indigo-600 hover:bg-indigo-700' : 'bg-amber-600 hover:bg-amber-700'
-              } transition-colors flex-grow`}
+              } transition-colors grow`}
             >
               {isNewsletter(signal) ? 'Subscribe to Newsletter' : 'Read Article'}
             </button>

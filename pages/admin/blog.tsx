@@ -222,7 +222,7 @@ export default function AdminBlogPage() {
                 </h1>
                 <button
                   onClick={() => setIsEditorOpen(false)}
-                  className="px-4 py-2 bg-gray-200 hover:bg-gray-300 text-gray-800 rounded"
+                  className="px-4 py-2 bg-gray-200 hover:bg-gray-300 text-gray-800 rounded-sm"
                 >
                   Cancel
                 </button>
@@ -250,13 +250,13 @@ export default function AdminBlogPage() {
 
               {/* Alerts */}
               {error && (
-                <div className="mb-4 p-4 bg-red-100 border border-red-400 text-red-700 rounded">
+                <div className="mb-4 p-4 bg-red-100 border border-red-400 text-red-700 rounded-sm">
                   {error}
                 </div>
               )}
 
               {successMessage && (
-                <div className="mb-4 p-4 bg-green-100 border border-green-400 text-green-700 rounded">
+                <div className="mb-4 p-4 bg-green-100 border border-green-400 text-green-700 rounded-sm">
                   {successMessage}
                 </div>
               )}
@@ -319,7 +319,7 @@ export default function AdminBlogPage() {
               </div>
 
               {/* Blog posts table */}
-              <div className="bg-white rounded-lg shadow overflow-hidden">
+              <div className="bg-white rounded-lg shadow-sm overflow-hidden">
                 {isLoading ? (
                   <div className="p-8 text-center">
                     <div className="inline-block h-8 w-8 animate-spin rounded-full border-4 border-solid border-indigo-600 border-r-transparent align-[-0.125em]" />
@@ -334,7 +334,7 @@ export default function AdminBlogPage() {
                     </p>
                     <button
                       onClick={handleNewPost}
-                      className="mt-4 px-4 py-2 bg-indigo-600 text-white rounded hover:bg-indigo-700"
+                      className="mt-4 px-4 py-2 bg-indigo-600 text-white rounded-sm hover:bg-indigo-700"
                     >
                       Create Your First Post
                     </button>

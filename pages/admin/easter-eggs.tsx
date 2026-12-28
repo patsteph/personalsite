@@ -62,7 +62,7 @@ function EasterEggsAdminPage() {
           </button>
         </div>
 
-        <div className="bg-white rounded-lg shadow p-6 mb-8">
+        <div className="bg-white rounded-lg shadow-sm p-6 mb-8">
           <h2 className="text-lg font-medium text-gray-700 mb-4">Easter Eggs Overview</h2>
           
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -94,10 +94,10 @@ function EasterEggsAdminPage() {
           </p>
           
           <ol className="list-decimal pl-5 space-y-2 text-indigo-700">
-            <li>Define a new Easter egg in <code className="bg-indigo-100 px-1 rounded">lib/easter-eggs/implementations.ts</code></li>
-            <li>Register it in the <code className="bg-indigo-100 px-1 rounded">registerAllEasterEggs()</code> function</li>
-            <li>Add trigger points using <code className="bg-indigo-100 px-1 rounded">useEasterEggTrigger()</code> in components</li>
-            <li>For custom trigger types, update the <code className="bg-indigo-100 px-1 rounded">EasterEggListener.tsx</code> component</li>
+            <li>Define a new Easter egg in <code className="bg-indigo-100 px-1 rounded-sm">lib/easter-eggs/implementations.ts</code></li>
+            <li>Register it in the <code className="bg-indigo-100 px-1 rounded-sm">registerAllEasterEggs()</code> function</li>
+            <li>Add trigger points using <code className="bg-indigo-100 px-1 rounded-sm">useEasterEggTrigger()</code> in components</li>
+            <li>For custom trigger types, update the <code className="bg-indigo-100 px-1 rounded-sm">EasterEggListener.tsx</code> component</li>
           </ol>
         </div>
       </div>
