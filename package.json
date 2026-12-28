@@ -44,7 +44,7 @@
     "cors": "^2.8.5",
     "date-fns": "^4.1.0",
     "firebase": "^11.4.0",
-    "firebase-admin": "^14.5.0",
+    "firebase-admin": "^14.7.0",
     "framer-motion": "^12.8.0",
     "gray-matter": "^4.0.3",
     "js-cookie": "^3.0.5",
