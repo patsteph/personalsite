@@ -45,7 +45,7 @@
     "date-fns": "^4.1.0",
     "firebase": "^13.5.1",
     "firebase-admin": "^14.7.0",
-    "framer-motion": "^12.8.0",
+    "framer-motion": "^15.0.3",
     "gray-matter": "^4.0.3",
     "js-cookie": "^3.0.5",
     "next": "^16.5.3",
