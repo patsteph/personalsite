@@ -55,7 +55,7 @@ const FeedbackWidget = () => {
               <select
                 value={category}
                 onChange={(e: ChangeEvent<HTMLSelectElement>) => setCategory(e.target.value)}
-                className="w-full mb-2 p-2 border rounded"
+                className="w-full mb-2 p-2 border rounded-sm"
                 required
               >
                 <option value="">Select category</option>
@@ -68,7 +68,7 @@ const FeedbackWidget = () => {
               <textarea
                 value={feedback}
                 onChange={(e: ChangeEvent<HTMLTextAreaElement>) => setFeedback(e.target.value)}
-                className="w-full p-2 border rounded mb-2"
+                className="w-full p-2 border rounded-sm mb-2"
                 placeholder="Your feedback (max 500 characters)"
                 maxLength={500}
                 rows={4}
@@ -78,13 +78,13 @@ const FeedbackWidget = () => {
                 <button
                   type="button"
                   onClick={() => setIsOpen(false)}
-                  className="px-3 py-1 bg-gray-200 rounded hover:bg-gray-300"
+                  className="px-3 py-1 bg-gray-200 rounded-sm hover:bg-gray-300"
                 >
                   Cancel
                 </button>
                 <button
                   type="submit"
-                  className="px-3 py-1 bg-steel-blue text-white rounded hover:bg-accent"
+                  className="px-3 py-1 bg-steel-blue text-white rounded-sm hover:bg-accent"
                 >
                   Submit
                 </button>

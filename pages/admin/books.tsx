@@ -152,40 +152,40 @@ export default function AdminBooksPage() {
         
         {/* Stats cards */}
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4 w-full mb-6">
-          <div className="bg-white rounded-lg shadow p-4 text-center">
+          <div className="bg-white rounded-lg shadow-sm p-4 text-center">
             <p className="text-gray-600 text-sm">Total Books</p>
             <p className="text-2xl font-bold text-indigo-600">{books.length}</p>
           </div>
           
-          <div className="bg-white rounded-lg shadow p-4 text-center">
+          <div className="bg-white rounded-lg shadow-sm p-4 text-center">
             <p className="text-gray-600 text-sm">Read</p>
             <p className="text-2xl font-bold text-green-600">
               {books.filter(book => book.status === 'read').length}
             </p>
           </div>
           
-          <div className="bg-white rounded-lg shadow p-4 text-center">
+          <div className="bg-white rounded-lg shadow-sm p-4 text-center">
             <p className="text-gray-600 text-sm">Reading</p>
             <p className="text-2xl font-bold text-amber-600">
               {books.filter(book => book.status === 'reading').length}
             </p>
           </div>
           
-          <div className="bg-white rounded-lg shadow p-4 text-center">
+          <div className="bg-white rounded-lg shadow-sm p-4 text-center">
             <p className="text-gray-600 text-sm">To Read</p>
             <p className="text-2xl font-bold text-blue-600">
               {books.filter(book => book.status === 'to-read').length}
             </p>
           </div>
           
-          <div className="bg-white rounded-lg shadow p-4 text-center">
+          <div className="bg-white rounded-lg shadow-sm p-4 text-center">
             <p className="text-gray-600 text-sm">Duplicates</p>
             <p className="text-2xl font-bold text-red-600">
               {Object.values(duplicateGroups).flat().length}
             </p>
           </div>
           
-          <div className="bg-white rounded-lg shadow p-4 text-center">
+          <div className="bg-white rounded-lg shadow-sm p-4 text-center">
             <p className="text-gray-600 text-sm">Last 45 Days</p>
             <p className="text-2xl font-bold text-purple-600">
               {books.filter(book => {
@@ -203,7 +203,7 @@ export default function AdminBooksPage() {
       <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
         {/* Book list */}
         <div className="md:col-span-1">
-          <div className="bg-white rounded-lg shadow p-4">
+          <div className="bg-white rounded-lg shadow-sm p-4">
             <div className="mb-4">
               <div className="flex items-center justify-between">
                 <h2 className="text-xl font-bold text-steel-blue">
@@ -296,12 +296,12 @@ export default function AdminBooksPage() {
           ) : selectedBook ? (
             <BookForm existingBook={selectedBook} onSuccess={handleBookSuccess} />
           ) : (
-            <div className="bg-white rounded-lg shadow p-6 flex items-center justify-center h-64">
+            <div className="bg-white rounded-lg shadow-sm p-6 flex items-center justify-center h-64">
               <div className="text-center text-gray-500">
                 <p className="mb-4">Select a book to edit or add a new one.</p>
                 <button
                   onClick={() => setShowAddForm(true)}
-                  className="bg-steel-blue hover:bg-accent text-white font-medium py-2 px-4 rounded transition-colors"
+                  className="bg-steel-blue hover:bg-accent text-white font-medium py-2 px-4 rounded-sm transition-colors"
                 >
                   Add New Book
                 </button>

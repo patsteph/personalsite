@@ -59,7 +59,7 @@ export default function AnalyticsPage() {
         <div className="max-w-6xl mx-auto">
           {/* Time Range Selector */}
           <div className="flex justify-end mb-6">
-            <div className="inline-flex rounded-md shadow-sm" role="group">
+            <div className="inline-flex rounded-md shadow-xs" role="group">
               {timeRangeOptions.map(option => (
                 <button
                   key={option.value}

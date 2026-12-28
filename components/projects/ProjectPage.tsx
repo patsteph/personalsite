@@ -31,7 +31,7 @@ export default function ProjectPage({ title, description, crumbs = [], children 
 
 export function Card({ title, children }: { title?: string; children: ReactNode }) {
   return (
-    <div className="bg-white rounded-lg shadow p-3 mb-6 text-steel-blue leading-relaxed space-y-3">
+    <div className="bg-white rounded-lg shadow-sm p-3 mb-6 text-steel-blue leading-relaxed space-y-3">
       {title && <h2 className="text-xl font-bold text-accent">{title}</h2>}
       {children}
     </div>

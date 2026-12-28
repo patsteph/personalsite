@@ -35,7 +35,7 @@ export default function SettingsPage() {
       
       <AdminLayout pageTitle="Settings" loading={loading}>
         <div className="max-w-4xl mx-auto">
-          <div className="bg-white shadow rounded-lg mb-6">
+          <div className="bg-white shadow-sm rounded-lg mb-6">
             <div className="p-6">
               <h2 className="text-lg font-medium text-gray-900 mb-4">Account Settings</h2>
               
@@ -52,7 +52,7 @@ export default function SettingsPage() {
                     <p className="text-sm font-medium text-gray-900">Dark Mode</p>
                     <p className="text-sm text-gray-500">Enable dark mode throughout the admin interface</p>
                   </div>
-                  <div className="ml-4 flex-shrink-0">
+                  <div className="ml-4 shrink-0">
                     <label className="relative inline-flex items-center cursor-pointer">
                       <input 
                         type="checkbox" 
@@ -73,7 +73,7 @@ export default function SettingsPage() {
                     <p className="text-sm font-medium text-gray-900">Email Notifications</p>
                     <p className="text-sm text-gray-500">Receive email notifications for important events</p>
                   </div>
-                  <div className="ml-4 flex-shrink-0">
+                  <div className="ml-4 shrink-0">
                     <label className="relative inline-flex items-center cursor-pointer">
                       <input 
                         type="checkbox" 
@@ -92,7 +92,7 @@ export default function SettingsPage() {
             </div>
           </div>
           
-          <div className="bg-white shadow rounded-lg mb-6">
+          <div className="bg-white shadow-sm rounded-lg mb-6">
             <div className="p-6">
               <h2 className="text-lg font-medium text-gray-900 mb-4">Security</h2>
               
@@ -100,14 +100,14 @@ export default function SettingsPage() {
                 <div className="flex flex-col space-y-4">
                   <button
                     onClick={() => toast.success('Password reset email sent!')}
-                    className="inline-flex justify-center py-2 px-4 border border-transparent shadow-sm text-sm font-medium rounded-md text-white bg-blue-600 hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500"
+                    className="inline-flex justify-center py-2 px-4 border border-transparent shadow-xs text-sm font-medium rounded-md text-white bg-blue-600 hover:bg-blue-700 focus:outline-hidden focus:ring-2 focus:ring-offset-2 focus:ring-blue-500"
                   >
                     Change Password
                   </button>
                   
                   <button
                     onClick={handleSignOut}
-                    className="inline-flex justify-center py-2 px-4 border border-transparent shadow-sm text-sm font-medium rounded-md text-white bg-red-600 hover:bg-red-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-red-500"
+                    className="inline-flex justify-center py-2 px-4 border border-transparent shadow-xs text-sm font-medium rounded-md text-white bg-red-600 hover:bg-red-700 focus:outline-hidden focus:ring-2 focus:ring-offset-2 focus:ring-red-500"
                   >
                     Sign Out
                   </button>

@@ -284,29 +284,29 @@ export default function BookForm({ existingBook, onSuccess }: BookFormProps) {
   };
 
   return (
-    <div className="bg-white rounded-lg shadow p-6">
+    <div className="bg-white rounded-lg shadow-sm p-6">
       <h2 className="text-xl font-bold text-accent mb-6">
         {existingBook ? t('admin.bookManagement', 'Edit Book') : t('admin.bookManagement', 'Add New Book')}
       </h2>
       
       {error && (
-        <div className="bg-red-100 text-red-700 p-3 rounded mb-4">
+        <div className="bg-red-100 text-red-700 p-3 rounded-sm mb-4">
           {error}
         </div>
       )}
       
       {success && (
-        <div className="bg-green-100 text-green-700 p-3 rounded mb-4">
+        <div className="bg-green-100 text-green-700 p-3 rounded-sm mb-4">
           {success}
         </div>
       )}
       
       {/* Duplicate Warning */}
       {showDuplicateWarning && duplicateBooks.length > 0 && (
-        <div className="mb-6 p-4 border border-yellow-500 bg-yellow-50 rounded">
+        <div className="mb-6 p-4 border border-yellow-500 bg-yellow-50 rounded-sm">
           <h3 className="font-bold text-yellow-700 mb-2">Potential Duplicate{duplicateBooks.length > 1 ? 's' : ''} Found ({duplicateBooks.length})</h3>
           <p className="mb-3 text-sm">The following book{duplicateBooks.length > 1 ? 's' : ''} with similar details already exist in your collection:</p>
-          <div className="max-h-60 overflow-y-auto mb-3 border border-yellow-200 rounded">
+          <div className="max-h-60 overflow-y-auto mb-3 border border-yellow-200 rounded-sm">
             {duplicateBooks.map((book, index) => (
               <div key={book.id} className={`p-3 text-sm ${index % 2 === 0 ? 'bg-yellow-50' : 'bg-white'}`}>
                 <div className="font-semibold">{book.title}</div>
@@ -320,7 +320,7 @@ export default function BookForm({ existingBook, onSuccess }: BookFormProps) {
             <button 
               type="button"
               onClick={() => setShowDuplicateWarning(false)}
-              className="px-3 py-1 text-sm bg-white border border-yellow-500 text-yellow-700 rounded hover:bg-yellow-50"
+              className="px-3 py-1 text-sm bg-white border border-yellow-500 text-yellow-700 rounded-sm hover:bg-yellow-50"
             >
               Cancel
             </button>
@@ -358,7 +358,7 @@ export default function BookForm({ existingBook, onSuccess }: BookFormProps) {
                   setError(`Error adding book: ${error instanceof Error ? error.message : 'Please try again.'}`);
                 }
               }}
-              className="px-3 py-1 text-sm bg-yellow-500 text-white rounded hover:bg-yellow-600"
+              className="px-3 py-1 text-sm bg-yellow-500 text-white rounded-sm hover:bg-yellow-600"
             >
               Add Anyway
             </button>
@@ -407,8 +407,8 @@ export default function BookForm({ existingBook, onSuccess }: BookFormProps) {
               onChange={handleIsbnChange}
               disabled={!!existingBook}
               className={`
-                flex-grow px-3 py-2 border border-gray-300 rounded-l-md 
-                focus:outline-none focus:ring-steel-blue focus:border-steel-blue
+                grow px-3 py-2 border border-gray-300 rounded-l-md 
+                focus:outline-hidden focus:ring-steel-blue focus:border-steel-blue
                 ${existingBook ? 'bg-gray-100' : ''}
               `}
               placeholder="Enter ISBN (e.g., 9780061122415)"
@@ -419,7 +419,7 @@ export default function BookForm({ existingBook, onSuccess }: BookFormProps) {
               disabled={loading || !isbn}
               className={`
                 bg-steel-blue hover:bg-accent text-white font-medium py-2 px-4 rounded-r-md
-                transition-colors focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-steel-blue
+                transition-colors focus:outline-hidden focus:ring-2 focus:ring-offset-2 focus:ring-steel-blue
                 ${(loading || !isbn) ? 'opacity-70 cursor-not-allowed' : ''}
               `}
             >
@@ -438,7 +438,7 @@ export default function BookForm({ existingBook, onSuccess }: BookFormProps) {
                 type="text"
                 value={searchQuery}
                 onChange={handleSearchQueryChange}
-                className="flex-grow px-3 py-2 border border-gray-300 rounded-l-md focus:outline-none focus:ring-steel-blue focus:border-steel-blue"
+                className="grow px-3 py-2 border border-gray-300 rounded-l-md focus:outline-hidden focus:ring-steel-blue focus:border-steel-blue"
                 placeholder="Enter title or author name"
               />
               <button
@@ -446,7 +446,7 @@ export default function BookForm({ existingBook, onSuccess }: BookFormProps) {
                 disabled={loading || !searchQuery}
                 className={`
                   bg-steel-blue hover:bg-accent text-white font-medium py-2 px-4 rounded-r-md
-                  transition-colors focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-steel-blue
+                  transition-colors focus:outline-hidden focus:ring-2 focus:ring-offset-2 focus:ring-steel-blue
                   ${(loading || !searchQuery) ? 'opacity-70 cursor-not-allowed' : ''}
                 `}
               >
@@ -468,7 +468,7 @@ export default function BookForm({ existingBook, onSuccess }: BookFormProps) {
                 className="flex items-start p-3 border-b border-gray-200 hover:bg-light-accent cursor-pointer"
                 onClick={() => handleSelectBook(book)}
               >
-                <div className="flex-shrink-0 w-12 h-16 mr-3 bg-gray-200 flex items-center justify-center">
+                <div className="shrink-0 w-12 h-16 mr-3 bg-gray-200 flex items-center justify-center">
                   {book.imageLinks?.thumbnail ? (
                     <img 
                       src={book.imageLinks.thumbnail} 
@@ -479,7 +479,7 @@ export default function BookForm({ existingBook, onSuccess }: BookFormProps) {
                     <span className="text-xs text-gray-500">No Cover</span>
                   )}
                 </div>
-                <div className="flex-grow">
+                <div className="grow">
                   <h4 className="font-medium">{book.title}</h4>
                   <p className="text-sm text-gray-600">{book.authors?.join(', ')}</p>
                   {book.publishedDate && <p className="text-xs text-gray-500">{book.publishedDate}</p>}
@@ -534,7 +534,7 @@ export default function BookForm({ existingBook, onSuccess }: BookFormProps) {
           id="status"
           value={status}
           onChange={handleStatusChange}
-          className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-steel-blue focus:border-steel-blue"
+          className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-hidden focus:ring-steel-blue focus:border-steel-blue"
         >
           <option value="read">{t('books.read', 'Read')}</option>
           <option value="reading">{t('books.reading', 'Currently Reading')}</option>
@@ -555,7 +555,7 @@ export default function BookForm({ existingBook, onSuccess }: BookFormProps) {
             id="userRating"
             value={bookData?.userRating || '0'}
             onChange={(e) => setBookData(prev => ({ ...prev, userRating: Number(e.target.value) }))}
-            className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-steel-blue focus:border-steel-blue"
+            className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-hidden focus:ring-steel-blue focus:border-steel-blue"
           >
             <option value="0">-- Select Rating --</option>
             <option value="1">⭐ (1 Star)</option>
@@ -579,7 +579,7 @@ export default function BookForm({ existingBook, onSuccess }: BookFormProps) {
           value={notes}
           onChange={handleNotesChange}
           rows={4}
-          className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-steel-blue focus:border-steel-blue"
+          className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-hidden focus:ring-steel-blue focus:border-steel-blue"
           placeholder="Your thoughts about this book..."
         />
       </div>
@@ -593,7 +593,7 @@ export default function BookForm({ existingBook, onSuccess }: BookFormProps) {
               disabled={loading}
               className={`
                 bg-steel-blue hover:bg-accent text-white font-medium py-2 px-4 rounded
-                transition-colors focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-steel-blue
+                transition-colors focus:outline-hidden focus:ring-2 focus:ring-offset-2 focus:ring-steel-blue
                 ${loading ? 'opacity-70 cursor-not-allowed' : ''}
               `}
             >
@@ -606,7 +606,7 @@ export default function BookForm({ existingBook, onSuccess }: BookFormProps) {
               disabled={loading}
               className={`
                 bg-red-600 hover:bg-red-700 text-white font-medium py-2 px-4 rounded
-                transition-colors focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-red-600
+                transition-colors focus:outline-hidden focus:ring-2 focus:ring-offset-2 focus:ring-red-600
                 ${loading ? 'opacity-70 cursor-not-allowed' : ''}
               `}
             >
@@ -620,7 +620,7 @@ export default function BookForm({ existingBook, onSuccess }: BookFormProps) {
             disabled={loading || !bookData}
             className={`
               bg-steel-blue hover:bg-accent text-white font-medium py-2 px-4 rounded
-              transition-colors focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-steel-blue
+              transition-colors focus:outline-hidden focus:ring-2 focus:ring-offset-2 focus:ring-steel-blue
               ${(loading || !bookData) ? 'opacity-70 cursor-not-allowed' : ''}
             `}
           >

@@ -22,7 +22,7 @@ export default function EducationSection({ education }: EducationSectionProps) {
       
       <div className="space-y-4">
         {education.map((edu, index) => (
-          <div key={index} className="bg-white rounded-lg shadow p-6">
+          <div key={index} className="bg-white rounded-lg shadow-sm p-6">
             <h3 className="text-xl font-semibold text-steel-blue">{edu.school}</h3>
             <div className="text-gray-600">
               {edu.location && edu.location} {edu.year && `| ${edu.year}`}

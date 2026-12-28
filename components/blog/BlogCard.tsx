@@ -44,7 +44,7 @@ export default function BlogCard({
   return (
     <article
       className={`
-        bg-white rounded-lg overflow-hidden shadow-sm transition-all duration-300
+        bg-white rounded-lg overflow-hidden shadow-xs transition-all duration-300
         ${isExpanded ? "shadow-md" : "hover:shadow-md"}
         ${!isExpanded ? "hover:bg-gray-50" : ""}
         relative cursor-pointer
@@ -54,7 +54,7 @@ export default function BlogCard({
       <div className="flex flex-col md:flex-row">
         {/* Thumbnail image (if available) */}
         {post.coverImage && (
-          <div className="md:w-1/4 flex-shrink-0">
+          <div className="md:w-1/4 shrink-0">
             <div className="h-48 w-full relative overflow-hidden bg-gray-100">
               <img
                 src={post.coverImage}
@@ -98,7 +98,7 @@ export default function BlogCard({
                     });
                 }}
                 title="Copy share link"
-                className="flex-shrink-0 p-1 text-gray-400 hover:text-steel-blue transition-colors duration-200 rounded"
+                className="shrink-0 p-1 text-gray-400 hover:text-steel-blue transition-colors duration-200 rounded-sm"
                 aria-label="Copy share link"
               >
                 <svg

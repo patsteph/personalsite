@@ -141,21 +141,21 @@ const FeedbackAnalytics = () => {
       <h2 className="text-2xl font-bold">Feedback Analytics</h2>
       
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
-        <div className="bg-white p-4 rounded-lg shadow">
+        <div className="bg-white p-4 rounded-lg shadow-sm">
           <h3 className="text-lg font-medium mb-4">Feedback Summary</h3>
           <div className="grid grid-cols-2 gap-4">
-            <div className="p-3 bg-gray-50 rounded text-center">
+            <div className="p-3 bg-gray-50 rounded-sm text-center">
               <p className="text-sm text-gray-500">Total Feedback</p>
               <p className="text-2xl font-bold text-steel-blue">{feedbackItems.length}</p>
             </div>
-            <div className="p-3 bg-gray-50 rounded text-center">
+            <div className="p-3 bg-gray-50 rounded-sm text-center">
               <p className="text-sm text-gray-500">Categories</p>
               <p className="text-2xl font-bold text-steel-blue">{categoryStats.length}</p>
             </div>
           </div>
         </div>
         
-        <div className="bg-white p-4 rounded-lg shadow">
+        <div className="bg-white p-4 rounded-lg shadow-sm">
           <h3 className="text-lg font-medium mb-4">Site Statistics</h3>
           <div className="text-center p-4">
             <p className="text-sm text-gray-500 mb-2">Total Site Visitors</p>
@@ -165,7 +165,7 @@ const FeedbackAnalytics = () => {
         </div>
       </div>
       
-      <div className="bg-white p-4 rounded-lg shadow">
+      <div className="bg-white p-4 rounded-lg shadow-sm">
         <h3 className="text-lg font-medium mb-4">Categories Summary</h3>
         <div className="overflow-x-auto">
           <table className="min-w-full table-auto">
@@ -192,7 +192,7 @@ const FeedbackAnalytics = () => {
         </div>
       </div>
       
-      <div className="bg-white p-4 rounded-lg shadow">
+      <div className="bg-white p-4 rounded-lg shadow-sm">
         <h3 className="text-lg font-medium mb-4">Sentiment Distribution</h3>
         <div className="overflow-x-auto">
           <table className="min-w-full table-auto">
@@ -220,7 +220,7 @@ const FeedbackAnalytics = () => {
       </div>
       
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-        <div className="bg-white p-4 rounded-lg shadow">
+        <div className="bg-white p-4 rounded-lg shadow-sm">
           <h3 className="text-lg font-medium mb-4">Recent Feedback</h3>
           <div className="overflow-x-auto">
             <table className="min-w-full table-auto">
@@ -249,25 +249,25 @@ const FeedbackAnalytics = () => {
           </div>
         </div>
       
-        <div className="bg-white p-4 rounded-lg shadow">
+        <div className="bg-white p-4 rounded-lg shadow-sm">
           <h3 className="text-lg font-medium mb-4">Blog Reactions Summary</h3>
           <div className="grid grid-cols-2 gap-4 mb-6">
-            <div className="p-3 bg-gray-50 rounded text-center">
+            <div className="p-3 bg-gray-50 rounded-sm text-center">
               <span className="text-xl">👍</span>
               <p className="text-3xl font-bold text-blue-500 my-2">{reactionStats.thumbsUp}</p>
               <p className="text-xs text-gray-500">Thumbs Up</p>
             </div>
-            <div className="p-3 bg-gray-50 rounded text-center">
+            <div className="p-3 bg-gray-50 rounded-sm text-center">
               <span className="text-xl">🎉</span>
               <p className="text-3xl font-bold text-purple-500 my-2">{reactionStats.celebrate}</p>
               <p className="text-xs text-gray-500">Celebrate</p>
             </div>
-            <div className="p-3 bg-gray-50 rounded text-center">
+            <div className="p-3 bg-gray-50 rounded-sm text-center">
               <span className="text-xl">🧠</span>
               <p className="text-3xl font-bold text-green-500 my-2">{reactionStats.insightful}</p>
               <p className="text-xs text-gray-500">Insightful</p>
             </div>
-            <div className="p-3 bg-gray-50 rounded text-center">
+            <div className="p-3 bg-gray-50 rounded-sm text-center">
               <span className="text-xl">😐</span>
               <p className="text-3xl font-bold text-amber-500 my-2">{reactionStats.meh}</p>
               <p className="text-xs text-gray-500">Meh</p>
@@ -279,7 +279,7 @@ const FeedbackAnalytics = () => {
         </div>
       </div>
       
-      <div className="bg-white p-4 rounded-lg shadow">
+      <div className="bg-white p-4 rounded-lg shadow-sm">
         <h3 className="text-lg font-medium mb-4">Detailed Feedback History</h3>
         <div className="overflow-x-auto">
           <table className="min-w-full table-auto">

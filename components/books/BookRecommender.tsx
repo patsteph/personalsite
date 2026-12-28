@@ -138,7 +138,7 @@ const BookRecommender: React.FC<BookRecommenderProps> = ({ books, onViewBook }) 
   
   return (
     <div className="my-8 max-w-4xl mx-auto">
-      <div className="bg-gradient-to-r from-blue-50 to-indigo-50 rounded-lg shadow-sm border border-gray-200 p-6">
+      <div className="bg-linear-to-r from-blue-50 to-indigo-50 rounded-lg shadow-xs border border-gray-200 p-6">
         <h2 className="text-2xl font-bold text-gray-800 mb-4">AI Book Recommendations</h2>
         
         {currentView === 'input' ? (
@@ -157,7 +157,7 @@ const BookRecommender: React.FC<BookRecommenderProps> = ({ books, onViewBook }) 
                   <select
                     value={genreInput}
                     onChange={(e) => setGenreInput(e.target.value)}
-                    className="block w-full pl-3 pr-10 py-2 text-base border-gray-300 focus:outline-none focus:ring-indigo-500 focus:border-indigo-500 sm:text-sm rounded-l-md"
+                    className="block w-full pl-3 pr-10 py-2 text-base border-gray-300 focus:outline-hidden focus:ring-indigo-500 focus:border-indigo-500 sm:text-sm rounded-l-md"
                   >
                     <option value="">Select a genre</option>
                     {allGenres.map((genre) => (
@@ -169,7 +169,7 @@ const BookRecommender: React.FC<BookRecommenderProps> = ({ books, onViewBook }) 
                   <button
                     type="button"
                     onClick={handleAddGenre}
-                    className="inline-flex items-center px-4 py-2 border border-transparent text-sm font-medium rounded-r-md shadow-sm text-white bg-indigo-600 hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500"
+                    className="inline-flex items-center px-4 py-2 border border-transparent text-sm font-medium rounded-r-md shadow-xs text-white bg-indigo-600 hover:bg-indigo-700 focus:outline-hidden focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500"
                     disabled={!genreInput}
                   >
                     Add
@@ -187,7 +187,7 @@ const BookRecommender: React.FC<BookRecommenderProps> = ({ books, onViewBook }) 
                         <button
                           type="button"
                           onClick={() => handleRemoveGenre(genre)}
-                          className="flex-shrink-0 ml-1.5 inline-flex text-indigo-500 focus:outline-none"
+                          className="shrink-0 ml-1.5 inline-flex text-indigo-500 focus:outline-hidden"
                         >
                           <span className="sr-only">Remove {genre}</span>
                           &times;
@@ -208,7 +208,7 @@ const BookRecommender: React.FC<BookRecommenderProps> = ({ books, onViewBook }) 
                   id="mood"
                   value={moodInput}
                   onChange={(e) => setMoodInput(e.target.value)}
-                  className="block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-indigo-500 focus:border-indigo-500 sm:text-sm"
+                  className="block w-full px-3 py-2 border border-gray-300 rounded-md shadow-xs focus:outline-hidden focus:ring-indigo-500 focus:border-indigo-500 sm:text-sm"
                   placeholder="e.g., uplifting, dark, introspective, adventurous"
                 />
               </div>
@@ -223,7 +223,7 @@ const BookRecommender: React.FC<BookRecommenderProps> = ({ books, onViewBook }) 
                   id="topics"
                   value={topicInput}
                   onChange={(e) => setTopicInput(e.target.value)}
-                  className="block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-indigo-500 focus:border-indigo-500 sm:text-sm"
+                  className="block w-full px-3 py-2 border border-gray-300 rounded-md shadow-xs focus:outline-hidden focus:ring-indigo-500 focus:border-indigo-500 sm:text-sm"
                   placeholder="e.g., time travel, philosophy, space exploration"
                 />
               </div>
@@ -237,7 +237,7 @@ const BookRecommender: React.FC<BookRecommenderProps> = ({ books, onViewBook }) 
                   id="similar-book"
                   value={similarBookId}
                   onChange={(e) => setSimilarBookId(e.target.value)}
-                  className="block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-indigo-500 focus:border-indigo-500 sm:text-sm"
+                  className="block w-full px-3 py-2 border border-gray-300 rounded-md shadow-xs focus:outline-hidden focus:ring-indigo-500 focus:border-indigo-500 sm:text-sm"
                 >
                   <option value="">Select a book (optional)</option>
                   {books
@@ -265,7 +265,7 @@ const BookRecommender: React.FC<BookRecommenderProps> = ({ books, onViewBook }) 
                   onChange={(e) => setMaxResults(Math.max(1, Math.min(10, parseInt(e.target.value))))}
                   min="1"
                   max="10"
-                  className="block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-indigo-500 focus:border-indigo-500 sm:text-sm"
+                  className="block w-full px-3 py-2 border border-gray-300 rounded-md shadow-xs focus:outline-hidden focus:ring-indigo-500 focus:border-indigo-500 sm:text-sm"
                 />
               </div>
               
@@ -275,7 +275,7 @@ const BookRecommender: React.FC<BookRecommenderProps> = ({ books, onViewBook }) 
                   type="button"
                   onClick={handleGetRecommendations}
                   disabled={loading || (!genres.length && !moodInput && !topicInput && !similarBookId)}
-                  className="inline-flex items-center px-4 py-2 border border-transparent text-sm font-medium rounded-md shadow-sm text-white bg-indigo-600 hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500 disabled:bg-gray-400"
+                  className="inline-flex items-center px-4 py-2 border border-transparent text-sm font-medium rounded-md shadow-xs text-white bg-indigo-600 hover:bg-indigo-700 focus:outline-hidden focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500 disabled:bg-gray-400"
                 >
                   {loading ? (
                     <>
@@ -310,12 +310,12 @@ const BookRecommender: React.FC<BookRecommenderProps> = ({ books, onViewBook }) 
             ) : (
               <div className="space-y-6">
                 {recommendations.map((rec) => (
-                  <div key={rec.book.id} className="bg-white rounded-lg shadow-sm border border-gray-200 overflow-hidden">
+                  <div key={rec.book.id} className="bg-white rounded-lg shadow-xs border border-gray-200 overflow-hidden">
                     <div className="p-4 sm:p-6">
                       <div className="flex flex-col sm:flex-row">
                         {/* Book Cover */}
-                        <div className="flex-shrink-0 sm:mr-6 mb-4 sm:mb-0">
-                          <div className="w-full sm:w-32 h-48 bg-gray-200 rounded overflow-hidden">
+                        <div className="shrink-0 sm:mr-6 mb-4 sm:mb-0">
+                          <div className="w-full sm:w-32 h-48 bg-gray-200 rounded-sm overflow-hidden">
                             {rec.book.imageLinks?.thumbnail ? (
                               <img
                                 src={rec.book.imageLinks.thumbnail}
@@ -385,7 +385,7 @@ const BookRecommender: React.FC<BookRecommenderProps> = ({ books, onViewBook }) 
                             <button
                               type="button"
                               onClick={() => onViewBook(rec.book)}
-                              className="inline-flex items-center px-3 py-1 border border-transparent text-xs font-medium rounded shadow-sm text-white bg-indigo-600 hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500"
+                              className="inline-flex items-center px-3 py-1 border border-transparent text-xs font-medium rounded-sm shadow-xs text-white bg-indigo-600 hover:bg-indigo-700 focus:outline-hidden focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500"
                             >
                               View Details
                             </button>

@@ -59,7 +59,7 @@ export default function BlogList({ posts, expandedPostSlug }: BlogListProps) {
           </div>
         ))
       ) : (
-        <div className="text-center py-12 bg-white rounded-lg shadow">
+        <div className="text-center py-12 bg-white rounded-lg shadow-sm">
           <p className="text-gray-600">No blog posts found.</p>
         </div>
       )}

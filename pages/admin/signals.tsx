@@ -275,12 +275,12 @@ const SignalsAdminPage: React.FC<SignalsAdminPageProps> = ({ initialSignals, ser
           </div>
 
           {error && (
-            <div className="mb-4 p-4 bg-red-100 border border-red-400 text-red-700 rounded" role="alert">
+            <div className="mb-4 p-4 bg-red-100 border border-red-400 text-red-700 rounded-sm" role="alert">
               {error}
             </div>
           )}
           {successMessage && (
-            <div className="mb-4 p-4 bg-green-100 border border-green-400 text-green-700 rounded" role="alert">
+            <div className="mb-4 p-4 bg-green-100 border border-green-400 text-green-700 rounded-sm" role="alert">
               {successMessage}
             </div>
           )}
@@ -320,14 +320,14 @@ const SignalsAdminPage: React.FC<SignalsAdminPageProps> = ({ initialSignals, ser
                     Articles ({signals.filter(s => s.type === 'article').length})
                   </button>
                 </div>
-                <div className="flex-grow">
+                <div className="grow">
                   <div className="relative">
                     <input
                       type="text"
                       placeholder="Search signals..."
                       value={searchQuery}
                       onChange={(e) => setSearchQuery(e.target.value)}
-                      className="w-full px-4 py-2 pl-10 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-steel-blue"
+                      className="w-full px-4 py-2 pl-10 border border-gray-300 rounded-md focus:outline-hidden focus:ring-2 focus:ring-steel-blue"
                     />
                     <svg className="absolute left-3 top-1/2 transform -translate-y-1/2 h-5 w-5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
                   </div>
@@ -351,7 +351,7 @@ const SignalsAdminPage: React.FC<SignalsAdminPageProps> = ({ initialSignals, ser
                 </button>
               </div>
 
-              <div className="bg-white rounded-lg shadow overflow-hidden">
+              <div className="bg-white rounded-lg shadow-sm overflow-hidden">
                 <div className="overflow-x-auto">
                   {isLoading && !signals.length ? (
                     <p className="p-4 text-center text-gray-500">Loading signals...</p>
